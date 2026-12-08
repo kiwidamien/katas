@@ -82,3 +82,68 @@ executable day01
         base ^>=4.17.2.1,
         aoc2026
     hs-source-dirs:   app
+
+executable day02
+    import:           shared-deps
+    main-is:          Day02.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+executable day03
+    import:           shared-deps
+    main-is:          Day03.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+executable day04
+    import:           shared-deps
+    main-is:          Day04.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+executable day04a
+    import:           shared-deps
+    main-is:          Day04a.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+executable day05
+    import:           shared-deps
+    main-is:          Day05.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+executable day06
+    import:           shared-deps
+    main-is:          Day06.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+executable day07
+    import:           shared-deps
+    main-is:          Day07.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
+
+
+executable day08
+    import:           shared-deps
+    main-is:          Day08.hs
+    build-depends:
+        base ^>=4.17.2.1,
+        aoc2026
+    hs-source-dirs:   app
